@@ -158,6 +158,11 @@ export default defineConfig(({ mode }) => {
     },
 
     build: {
+      // Maps are generated so tag builds can upload them to Sentry and so line/column
+      // positions in the public bundles resolve back to source. The `build` npm script runs
+      // scripts/public-dist.ts after Vite finishes: it moves every map to the build-machine
+      // `sourcemaps/` directory, strips sourceMappingURL references from dist and fails the
+      // build if a map, reference or checkout path remains in the public tree.
       sourcemap: true,
       rollupOptions: {
         onwarn(warning, warn) {

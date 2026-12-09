@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite --host 0.0.0.0",
-    "build": "tsc && vite build",
+    "build": "tsc && vite build && node scripts/public-dist.ts",
     "format": "npx prettier . --write",
     "orval-build": "rm -f src/domain/types/v1api/index.ts && npx orval --config ./orval.config.ts",
     "format:check": "npx prettier . --check",

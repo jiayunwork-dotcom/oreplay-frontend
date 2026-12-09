@@ -12,6 +12,7 @@ lerna-debug.log*
 node_modules
 dist
 dist-ssr
+sourcemaps
 
 # Editor directories and files
 .vscode/*
